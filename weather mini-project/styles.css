@@ -1,0 +1,166 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #121212;
+      color: #fff;
+      padding: 1rem;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      background: #1e1e1e;
+      padding: 1rem;
+      border-radius: 10px;
+    }
+    .logo {
+      font-size: 1.5rem;
+    }
+    .search-container {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    input {
+      padding: 0.5rem;
+      width: 250px;
+      border-radius: 5px;
+      border: none;
+      margin: 0.5rem 0;
+      text-decoration: none;
+    }
+    button {
+      background-color: #a78bfa;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+      gap: 1rem;
+    }
+    .left, .right {
+      flex: 1 1 400px;
+      background: #1e1e1e;
+      padding: 1rem;
+      border-radius: 10px;
+    }
+    .current-container, .seven-day-container {
+      margin-bottom: 1rem;
+      background: #2a2a2a;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    .forecast, .hourly {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .forecast div, .hourly div {
+      background: #2c2c2c;
+      padding: 10px;
+      border-radius: 8px;
+      text-align: center;
+      flex: 1 0 30%;
+    }
+    .now-weather-icons {
+      display: flex;
+      gap: 1rem;
+      margin-top: 0.5rem;
+      align-items: center;
+    }
+    .now-weather-icons p {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .now-weather h2 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+      color: #a78bfa;
+      text-shadow: 1px 1px #333;
+    }
+    .seven-day-blocks {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 1rem;
+    }
+    .day-block {
+      background: #2c2c2c;
+      padding: 10px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .day-block span {
+      font-size: 1.1rem;
+    }
+    #condition-text {
+      margin-top: 0.3rem;
+      font-style: italic;
+      color: #ccc;
+    }
+    .highlight-boxes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .highlight-box {
+      background: #2c2c2c;
+      padding: 1rem;
+      border-radius: 10px;
+      text-align: center;
+      font-size: 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .highlight-box span {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    .a{
+        font-size: 25px;
+    }
+    @media (max-width: 768px) {
+      input {
+        width: 100%;
+      }
+    }
+
+    .suggestions-list {
+  background-color: #333;
+  color: #fff;
+  position: absolute;
+  z-index: 10;
+  width: 250px;
+  border: none;
+  max-height: 200px;
+  overflow-y: auto;
+  border-radius: 5px;
+  margin-top: 2px;
+}
+
+.suggestions-list div {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.suggestions-list div:hover {
+  background-color: #333;
+}

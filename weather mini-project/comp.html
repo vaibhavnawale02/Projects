@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Comparison</title>
+  <link rel="stylesheet" href="comp.css">
+</head>
+<body>
+  <div class="inputs">
+  <div class="autocomplete-wrapper">
+    <input type="text" id="city1" placeholder="Enter First City" oninput="suggestCities(this, 'suggestions1')" />
+    <ul id="suggestions1" class="suggestions"></ul>
+  </div>
+
+  <div class="autocomplete-wrapper">
+    <input type="text" id="city2" placeholder="Enter Second City" oninput="suggestCities(this, 'suggestions2')" />
+    <ul id="suggestions2" class="suggestions"></ul>
+  </div>
+
+  <button onclick="compareWeather()">Compare</button>
+</div>
+
+  <script src="comp.js"></script>
+</body>
+</html>

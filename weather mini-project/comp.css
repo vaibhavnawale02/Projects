@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #1f1f1f; /* Dark theme */
+  margin: 0;
+  padding: 20px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.inputs input {
+  padding: 10px;
+  margin: 5px;
+  width: 40%;
+  font-size: 16px;
+  background-color: #2c2c2c;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-top: 10px;
+  background: #00796b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.comparison-box {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.city-box {
+  background: #2a2a2a; /* Between black and #2c2c2c */
+  padding: 20px;
+  border-radius: 12px;
+  width: 48%;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease;
+}
+
+.city-box:hover {
+  transform: translateY(-5px);
+}
+
+.city-box h2 {
+  color: #00e5ff;
+}
+
+.city-box p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.autocomplete-wrapper {
+  position: relative;
+  width: 40%;
+  display: inline-block;
+}
+
+.suggestions {
+  list-style: none;
+  background: #333;
+  color: white;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  width: 100%;
+  max-height: 180px;
+  overflow-y: auto;
+  border: 1px solid #444;
+  border-top: none;
+  z-index: 100;
+}
+
+.suggestions li {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.suggestions li:hover {
+  background: #444;
+}

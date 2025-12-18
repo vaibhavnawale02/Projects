@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weatherio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="styles.css" rel="stylesheet" />
+  <link rel="shortcut icon" href="./favicon.svg" />
+    
+  
+</head>
+<body>
+  <header>
+    <div class="logo">🌥️ weatherio</div>
+    <div class="search-container">
+  <input type="text" id="city-input" placeholder="Search city..." autocomplete />
+  <div id="suggestions" class="suggestions-list"></div>
+  <button id="search-btn">🔍</button>
+  <button id="current-location">📍 Current Location</button>
+</div>
+
+  </header>
+
+  <main>
+    <section class="left">
+      <div class="current-container">
+        <div class="now-weather">
+          <h2>Now</h2>
+          <h1 id="temperature">--°C</h1>
+          <p id="description">Loading...</p>
+          <p id="condition-text">Loading condition...</p>
+          <div class="now-weather-icons">
+            <p>📅 <span id="date"></span></p>
+            <p>📍 <span id="location"></span></p>
+          </div>
+        </div>
+        <div style="text-align: center; margin-top: 1rem;">
+            <button onclick="window.open('comp.html', '_blank')">compare weather</button>
+          </div>
+          <div style="text-align: center; margin-top: 1rem;">
+            <a href="chart.html">
+              <button id="show-graph-btn">📊 Show Graph</button>
+            </a>
+            
+          </div>
+      </div>
+      <div class="seven-day-container">
+        <h3>7-Day Forecast</h3>
+        <div class="seven-day-blocks" id="forecast-container"></div>
+      </div>
+    </section>
+
+    <section class="right">
+      <h3>Highlights</h3>
+      <div class="highlight-boxes">
+        <div class="highlight-box"><span>🌅</span>Sunrise: <div class="a" id="sunrise">--:--</div></div>
+        <div class="highlight-box"><span>🌇</span>Sunset: <div class="a" id="sunset">--:--</div></div>
+        <div class="highlight-box"><span>💧</span>Humidity: <div class="a" id="humidity">--%</div></div>
+        <div class="highlight-box"><span>🧭</span>Pressure: <div class="a"  id="pressure">---- hPa</div></div>
+        <div class="highlight-box"><span>👁️</span>Visibility: <div class="a" id="visibility">-- km</div></div>
+        <div class="highlight-box"><span>🌡️</span>Feels Like: <div class="a" id="feels-like">--°C</div></div>
+      </div>
+      <div class="highlight-box" style="margin-top: 1rem;">Air Quality: <div id="aqi"></div></div>
+
+      <h3 style="margin-top: 1rem;">Hourly Forecast</h3>
+      <div class="hourly" id="hourly-forecast"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
